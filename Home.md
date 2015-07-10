@@ -1,0 +1,1 @@
+Welcome to the The-Treasure-Trove wiki! The treasure trove is a collection of open-access papers and ebooks for any one with the intention to learn and conduct research without any paywalls or bureaucracy made by the large and mighty peer-reviewed journals and research institutions of our world.  
